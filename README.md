@@ -6,7 +6,7 @@
 
 </div>
 
-AI consultant and leader. I take AI from the first client conversation to delivery, and I build what I advise on: agentic AI and retrieval-augmented generation, Azure AI and MLOps, responsible AI, and Arabic and bilingual systems. MSc in Electrical Engineering (AI), published in IEEE and ACM venues, based in the UAE.
+AI consultant and leader. I take AI from the first client conversation to delivery, and I build what I advise on: agentic AI and retrieval-augmented generation, Azure and AWS, MLOps, responsible AI, and Arabic and bilingual systems. MSc in Electrical Engineering (AI), published in IEEE and ACM venues, based in the UAE.
 
 <a href="https://shahzeb-naeem.vercel.app/en#work"><img src="assets/h-work.png" alt="01 Selected work. What I've delivered." width="100%"></a>
 
@@ -53,6 +53,17 @@ Football Analytics · <i>model work, no public demo</i><br><br>
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%"><a href="https://shahzeb-naeem.vercel.app/en/work/tenderline"><img src="assets/c-tenderline.png" alt="Tenderline"></a></td>
+<td valign="top"><b>Also on AWS</b><br><br>Lambda, API Gateway, S3, ECR, EC2, IAM, CloudWatch and Bedrock, all defined in AWS CDK (TypeScript). Deployed from one container image to Lambda and, to compare, EC2.</td>
+</tr>
+<tr>
+<td>Evidence-backed review of supplier bids, built for a fictional bus depot package and inspired by public Dubai RTA procurement documents. Every extracted value cites its page. 97.8% field accuracy and 100% citation validity on a labelled synthetic set, 18 of 18 seeded issues caught. Independent project, not an RTA product. <a href="https://shahzeb-naeem.vercel.app/en/work/tenderline"><b>Case study →</b></a> &nbsp; <a href="https://github.com/snaeemm/tenderline"><b>Code →</b></a> &nbsp; <a href="https://6m8civ987f.execute-api.eu-north-1.amazonaws.com"><b>Live on AWS →</b></a> &nbsp; <a href="https://github.com/snaeemm/tenderline/releases/download/v1.0/tenderline-walkthrough.mp4"><b>Walkthrough film →</b></a></td>
+<td></td>
+</tr>
+</table>
+
 <details>
 <summary><b>Watch them move</b></summary>
 <br>
@@ -62,9 +73,9 @@ Football Analytics · <i>model work, no public demo</i><br><br>
 | <img src="assets/demo-granite.gif" width="300"> | <img src="assets/demo-darglobal.gif" width="300"> | <img src="assets/demo-sign.gif" width="300"> |
 
 
-| Gov Policy Copilot | Communications Intelligence Copilot |
-|---|---|
-| <img src="assets/demo-govcopilot.gif" width="300"> | <img src="assets/demo-comms-copilot.gif" width="300"> |
+| Gov Policy Copilot | Communications Intelligence Copilot | Tenderline |
+|---|---|---|
+| <img src="assets/demo-govcopilot.gif" width="300"> | <img src="assets/demo-comms-copilot.gif" width="300"> | <img src="assets/demo-tenderline.gif" width="300"> |
 
 </details>
 
@@ -75,7 +86,7 @@ Football Analytics · <i>model work, no public demo</i><br><br>
 | How I consult and lead | What I build |
 |---|---|
 | **AI consulting and discovery.** Starting from the client's real pain point, then turning requirements into proposed AI capabilities and use cases. | **Agentic AI and RAG.** A multi-agent platform used daily by internal teams, hybrid retrieval with rank fusion and re-ranking, tool-using agents. |
-| **Pre-sales and pitching.** Shaping the solution and the pitch with the client and the sales and technical teams. | **Azure AI, MLOps and LLMOps.** Azure OpenAI, AI Search and Machine Learning, MLflow, Bicep, release pipelines that block a deployment when answer quality drops. |
+| **Pre-sales and pitching.** Shaping the solution and the pitch with the client and the sales and technical teams. | **Cloud, MLOps and LLMOps.** Azure OpenAI, AI Search and Machine Learning with Bicep, AWS Lambda, API Gateway, S3, EC2 and Bedrock with CDK, MLflow, release pipelines that block a deployment when answer quality drops. |
 | **AI delivery from the business side.** Leading delivery of an AED 1.5M+ programme with C-suite and VP-level stakeholders. | **Responsible and governed AI.** Content safety, PII masking, human review and audit trails, mapped to the UAE AI Charter and PDPL. |
 | **Partnerships and a public voice.** AI20 Summit partnerships, panels and podcasts on AI. | **Arabic and bilingual AI.** Arabic and English retrieval, Bahraini-dialect speech, sign-language education. |
 | **Teams and mentoring.** Led an explainable-AI clinical decision support team, mentored 60+ students a semester. | **Computer vision and forecasting.** YOLO detection and tracking, deepfake research published in IEEE, LSTM forecasting. |
@@ -123,6 +134,10 @@ Football Analytics · <i>model work, no public demo</i><br><br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-08090b?style=flat-square&logo=pytorch&logoColor=5ad1ff)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-08090b?style=flat-square&logo=tensorflow&logoColor=5ad1ff)
 ![FastAPI](https://img.shields.io/badge/FastAPI-08090b?style=flat-square&logo=fastapi&logoColor=5ad1ff)
+![AWS](https://img.shields.io/badge/AWS-08090b?style=flat-square&logo=amazonwebservices&logoColor=5ad1ff)
+![LangChain](https://img.shields.io/badge/LangChain-08090b?style=flat-square&logo=langchain&logoColor=5ad1ff)
+![Next.js](https://img.shields.io/badge/Next.js-08090b?style=flat-square&logo=nextdotjs&logoColor=5ad1ff)
+![TypeScript](https://img.shields.io/badge/TypeScript-08090b?style=flat-square&logo=typescript&logoColor=5ad1ff)
 ![Svelte](https://img.shields.io/badge/Svelte-08090b?style=flat-square&logo=svelte&logoColor=5ad1ff)
 ![C++](https://img.shields.io/badge/C%2B%2B-08090b?style=flat-square&logo=cplusplus&logoColor=5ad1ff)
 
