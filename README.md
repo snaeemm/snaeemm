@@ -87,7 +87,7 @@ Football Analytics · <i>model work, no public demo</i><br><br>
 |---|---|
 | **AI consulting and discovery.** Starting from the client's real pain point, then turning requirements into proposed AI capabilities and use cases. | **Agentic AI and RAG.** A multi-agent platform used daily by internal teams, hybrid retrieval with rank fusion and re-ranking, tool-using agents. |
 | **Pre-sales and pitching.** Shaping the solution and the pitch with the client and the sales and technical teams. | **Cloud, MLOps and LLMOps.** Azure OpenAI, AI Search and Machine Learning with Bicep, AWS Lambda, API Gateway, S3, EC2 and Bedrock with CDK, MLflow, release pipelines that block a deployment when answer quality drops. |
-| **AI delivery from the business side.** Leading delivery of an AED 1.5M+ programme with C-suite and VP-level stakeholders. | **Responsible and governed AI.** Content safety, PII masking, human review and audit trails, mapped to the UAE AI Charter and PDPL. |
+| **AI delivery from the business side.** Leading delivery of an AED 2M programme with C-suite and VP-level stakeholders. | **Responsible and governed AI.** Content safety, PII masking, human review and audit trails, mapped to the UAE AI Charter and PDPL. |
 | **Partnerships and a public voice.** AI20 Summit partnerships, panels and podcasts on AI. | **Arabic and bilingual AI.** Arabic and English retrieval, Bahraini-dialect speech, sign-language education. |
 | **Teams and mentoring.** Led an explainable-AI clinical decision support team, mentored 60+ students a semester. | **Computer vision and forecasting.** YOLO detection and tracking, deepfake research published in IEEE, LSTM forecasting. |
 
